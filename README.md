@@ -1,6 +1,6 @@
 <p><img src="assets/header.svg" width="100%" alt="Muhammad Umair Javed. Robot manipulation and robot learning in ROS 2. Mechatronics and Control Engineering, UET Lahore."></p>
 
-I build robots in ROS 2, from simulation to real hardware. This page is for my code. For project videos and results, see my **[portfolio](https://muhammad-umair-javed.github.io/portfolio/)**.
+I build robots in ROS 2, from simulation to real hardware. For project videos and details, see my **[portfolio](https://muhammad-umair-javed.github.io/portfolio/)**.
 
 ### Working on now
 
@@ -13,8 +13,6 @@ I build robots in ROS 2, from simulation to real hardware. This page is for my c
 - **[self_balancing_robot](https://github.com/muhammad-umair-javed/self_balancing_robot)**: A two-wheeled robot in Gazebo with a PID balance controller in Python. The gains can be tuned while it runs.
 - **[cansat-2d-trajactory-tracker](https://github.com/muhammad-umair-javed/cansat-2d-trajactory-tracker)**: A ground station in Python that turns live IMU data into a 2D path with a Kalman filter.
 - **[hand-gesture-rc-car](https://github.com/muhammad-umair-javed/hand-gesture-rc-car-mediapipe-esp32)**: Drive a small car with hand gestures. MediaPipe reads the hand and an ESP32 runs the motors.
-- **[Visual-SLAM](https://github.com/muhammad-umair-javed/Visual-SLAM)**: Monocular visual odometry with ORB features, on a KITTI sequence and on a video from my phone.
-- **[cv-learning-practice](https://github.com/muhammad-umair-javed/cv-learning-practice)**: My computer vision exercises: camera calibration, corner detection and image stitching.
 
 ### Tools I use
 
